@@ -45,3 +45,16 @@
 //     i++
 // }while(i < 5);
 
+// let heading = document.getElementById("heading");
+
+// heading.innerText = "Minahil Irfan";
+
+let div = document.getElementById("box");
+
+div.innerHTML = "<p class='main'>hello world</p>"
+console.log(div);
+
+// function inputFun() {
+// let inputBox = document.getElementById("input")
+// console.log(inputBox.value)
+// }
